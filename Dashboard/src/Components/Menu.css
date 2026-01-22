@@ -1,0 +1,91 @@
+.menu-container {
+  width: 100%;
+  height: 100%;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.menu-container img {
+  width: 50px;
+}
+
+/* Menus wrapper */
+.menus {
+  display: flex;
+  align-items: center;
+}
+
+/* Menu list */
+.menus ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menus li {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+/* Menu item */
+.menu {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: rgb(70, 70, 70);
+}
+
+/* Active menu */
+.menu.selected {
+  color: rgb(245, 104, 52);
+}
+
+/* Hover effect */
+.menu:hover {
+  color: rgb(245, 104, 52);
+  cursor: pointer;
+}
+
+/* Divider */
+.menus hr {
+  border-left: 0.8px solid rgb(243, 242, 242);
+  height: 30px;
+  margin: 0 20px;
+}
+
+/* Profile section */
+.profile {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* Avatar */
+.profile .avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(252, 229, 252);
+  color: rgb(221, 139, 221);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  margin-right: 8px;
+}
+
+/* Username */
+.profile .username {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: rgb(70, 70, 70);
+}
+
+/* Profile hover */
+.profile:hover .username {
+  color: rgb(223, 91, 43);
+}
